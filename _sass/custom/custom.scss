@@ -255,6 +255,12 @@ details.ecg-level[open] summary { margin-bottom: 0.5rem; }
 }
 .main-content p:has(> img) > em { display: block; font-size: 0.875rem; color: #4a5568; }
 
+// Promo video on Home (index.md): full width like the photos, 16:9,
+// nothing downloads until the visitor presses play (preload="none").
+.ecg-video { margin: 1.25rem 0 0.75rem; }
+.ecg-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 6px; background: #f3f5f9; margin: 0 0 0.35rem; }
+.ecg-video figcaption { font-size: 0.875rem; font-style: italic; color: #4a5568; }
+
 // Language switch at the top right of a translated page (_includes/lang-switch.html)
 .ecg-lang-switch { display: flex; justify-content: flex-end; margin: 0 0 -0.25rem; }
 .ecg-lang-switch .btn { min-height: 44px; display: inline-flex; align-items: center; padding: 0.3rem 1rem; }
