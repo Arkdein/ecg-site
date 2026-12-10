@@ -3,7 +3,7 @@ title: Home
 nav_order: 1
 owner: ECG Webmaster RH
 portfolio: Editor
-last_reviewed: Nov 2026
+last_reviewed: Dec 2026
 description: Education and Career Guidance at River Valley High School — where to go for what you need today.
 ---
 
@@ -14,6 +14,33 @@ description: Education and Career Guidance at River Valley High School — where
 {: .fs-6 .fw-300 }
 
 At RVHS, Education and Career Guidance (ECG) helps every student understand who they are, explore education and career possibilities, and make informed decisions about their future.
+
+<figure class="ecg-video">
+<video controls preload="none" playsinline width="1920" height="1080" poster="assets/video/ecg-at-rvhs-2026-poster.jpg" aria-label="ECG@RVHS in 80 seconds: a tour of this website">
+<source src="assets/video/ecg-at-rvhs-2026.mp4" type="video/mp4">
+Your browser can't play this video. <a href="assets/video/ecg-at-rvhs-2026.mp4">Download it (MP4, 12 MB)</a>.
+</video>
+<figcaption>ECG@RVHS in 80 seconds, December 2026. Subtitles are on the video.</figcaption>
+</figure>
+
+<details class="ecg-level" markdown="1">
+<summary>Read the video transcript</summary>
+
+Every big decision about your future starts with a question.
+
+Now the answers are in one place. Introducing ECG at River Valley High School: our Education and Career Guidance website.
+
+**Discover.** Start here: choose Secondary student, JC student, or parent, and see what ECG looks like at every level, from Sec 1 to JC2. Then find our own programmes: the Sec 4 ECG Experience, Gap Exploration Month, HECGS Day, and Horizon.
+
+**Explore.** Compare Singapore's six autonomous universities, or look further, to the UK, the US, China and beyond. See how courses connect to careers, and use tools like the University Admission Score calculator.
+
+**Plan.** Find internships and programmes open right now. Weigh up scholarships and financial aid. And get one ECG email every Monday.
+
+When you'd rather talk to a person, book a session with our ECG Counsellor, or drop by the ECG Room. And parents, there's a page just for you, in English and Chinese.
+
+ECG at River Valley High School. Scan the code, and start your ECG journey.
+
+</details>
 
 {% include announcements.html %}
 
