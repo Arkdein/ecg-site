@@ -89,7 +89,7 @@ Many Chinese universities now ask international applicants to take the **China S
 - **Tsinghua** doesn't require it, but accepts CSCA results as one kind of academic evidence.
 - **Peking** required it for 2026 entry only from Chinese Government Scholarship applicants. Check its 2027 guide when it comes out.
 
-Since 2026 it has run five times a year, in January, March, April, June and December, and you can take it online at home with live proctoring. The 2027 dates haven't been published yet. Read the [Shanghai government's CSCA guide](https://english.shanghai.gov.cn/en-Individuals-Education-CSCA/20260813/9565875c1c214744971b07e9236da16f.html) and plan your sitting before your application deadline.
+Since 2026 it has run five times a year, in January, March, April, June and December, and you can take it online at home with live proctoring. The 2027 dates haven't been published yet. Read the [Shanghai government's CSCA guide](https://english.shanghai.gov.cn/en-Editor'sPick-StudyinShanghai/20260805/abaaa73bb6a743a1a9c73c9a6eae4ead.html) and plan your sitting before your application deadline.
 
 ## Review-based vs exam-based admission
 
