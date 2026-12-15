@@ -39,7 +39,7 @@ Work through these on [Career & Courses](career-and-courses.md#how-to-choose-a-c
 - [MySkillsFuture: Education Guide](https://go.gov.sg/exploreschools-preu): explore the universities, polytechnics and other institutions.
 - [MOE: Education after A-Levels](https://go.gov.sg/overview-pseis): an overview of the autonomous universities, polytechnics, arts institutions and other post-secondary options.
 - [MySkillsFuture: Calendar of Events](https://go.gov.sg/ecgcalendarpreu): upcoming open houses and career talks.
-- [MOE: The Next Step Forward](https://go.gov.sg/next-step-forward): stories of how others chose their education and career paths.
+- [MOE Schoolbag: Education and Career Guidance stories](https://www.schoolbag.edu.sg/story-tag/education-and-career-guidance/): MOE's articles on how young people found their way into courses and careers.
 - [MOE: What's Next after the A-Levels? (PDF)](https://www.myskillsfuture.gov.sg/content/dam/ECG%20What%27s%20Next%20A-Level.pdf): MOE's short guide to deciding, with questions to think about and useful links.
 
 ## Need help?
