@@ -32,9 +32,6 @@ Many scholarships, especially from the government and companies, come with a **b
 4. What happens if I change my mind about my course or career? What does breaking the bond cost?
 5. Am I choosing this for the work, or for the prestige?
 
-TODO: check these against the reflection questions in the concept paper and use whichever set the team prefers.
-{: .ecg-todo }
-
 ## What providers look for
 
 Grades matter, but providers also look for **passion** for the field and genuine wish to serve, **confidence and composure** under questioning, **teamwork** (shown through CCA and projects), **analytical thinking**, and **foresight** — thinking several steps ahead.
