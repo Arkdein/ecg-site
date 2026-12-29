@@ -67,7 +67,7 @@ Grades matter, but providers also look for **passion** for the field and genuine
 | Healthcare | [Healthcare scholarships (MOH Holdings)](https://www.healthcarescholarships.sg/) | Yes |
 | Defence, engineering and technology | [MINDEF scholarships](https://www.mindef.gov.sg/join-us/scholarships-and-sponsorships/scholarships/) (SAF, DSTA, DSO, CSIT) | Yes |
 | Home Team | [MHA scholarships](https://www.mha.gov.sg/careers/mha-scholarships) | Yes |
-| Community and youth | [People's Association scholarships](https://www.pa.gov.sg/careers/pa-scholarship/pa-scholarship/) | Yes |
+| Community and youth | [People's Association scholarships](https://www.pa.gov.sg/careers/scholarship/) | Yes |
 | Digital, tech and media | [SG Digital Scholarship (IMDA)](https://imda.gov.sg/Singapore-Digital-Scholarship) | Yes |
 | Studying in China | [SFCCA Scholarship](https://sfcca.sg/en/scholarship-bursary/) — for top Chinese universities | No |
 | Sciences and humanities | [Loke Cheng-Kim Foundation](https://www.lokefoundation.com.sg/) | No |
